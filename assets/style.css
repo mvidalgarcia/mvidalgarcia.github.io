@@ -48,6 +48,7 @@ time { color: var(--soft); font: 14px/1.6 var(--mono); white-space: nowrap; }
 .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 34px; border-bottom: 1px solid var(--rule); }
 .top h1 { margin: 0; border: 0; }
 .portrait { flex: none; width: 214px; aspect-ratio: 780 / 730; background: var(--ink); -webkit-mask: var(--portrait) center bottom / contain no-repeat; mask: var(--portrait) center bottom / contain no-repeat; }
+.role { font-size: clamp(23px, 3.6vw, 28px); line-height: 1.25; text-wrap: balance; }
 .now { margin-top: 40px; }
 .now h2 { margin: 0 0 .3em; color: var(--soft); font: 14px/1.6 var(--mono); }
 .colophon { text-wrap: balance; margin-top: 64px; color: var(--soft); font-size: 17px; font-style: italic; font-weight: 400; }
