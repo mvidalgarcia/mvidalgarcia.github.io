@@ -1,0 +1,10 @@
+title: Marco Vidal García
+description: Marco Vidal García, senior software engineer specialized in web.
+lang: en
+# One sentence for the "now" section of the home page. Empty hides the section.
+now: Struggling to spend more hours outdoors than in front of a screen.
+permalink: /thoughts/:title/
+exclude: [README.md]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, noindex: true }

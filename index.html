@@ -1,44 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Marco Vidal García</title>
-<meta name="description" content="Marco Vidal García, senior software engineer specialized in web.">
-<meta name="author" content="Marco Vidal García">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="favicon.ico">
-<style>
-  :root { --bg: #f7f2e8; --text: #514a40; --rule: #d9d1c0; }
-  * { box-sizing: border-box; }
-  html { background: var(--bg); }
-  body {
-    margin: 0;
-    padding: 4.8rem 1.6rem;
-    color: var(--text);
-    font: 16px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-  }
-  main { max-width: 65ch; margin: 0 auto; }
-  h1 {
-    font: inherit;
-    margin: 0 0 1.6rem;
-    padding-bottom: 0.8rem;
-    border-bottom: 1px solid var(--rule);
-  }
-  p { margin: 0 0 1.6rem; }
-  nav a { margin-right: 2ch; }
-  a { color: inherit; text-underline-offset: 0.25em; text-decoration-thickness: 1px; }
-  @media (max-width: 480px) { body { padding-top: 3.2rem; } }
-</style>
-</head>
-<body>
-<main>
+---
+layout: default
+---
+<header class="top">
   <h1>Marco Vidal García</h1>
-  <p>Senior software engineer, specialized in web.</p>
-  <nav>
-    <a href="https://github.com/mvidalgarcia">github</a>
-    <a href="https://www.linkedin.com/in/mvidalgarcia">linkedin</a>
-    <a href="mailto:marcovidal67@gmail.com">email</a>
-  </nav>
-</main>
-</body>
-</html>
+  <div class="portrait" role="img" aria-label="Pen drawing of Marco in a cap"></div>
+</header>
+<p>Senior software engineer, specialized in web.</p>
+{% if site.now %}<section class="now">
+  <h2>now</h2>
+  <p>{{ site.now | escape }}</p>
+</section>
+{% endif %}<nav class="links" aria-label="Links">
+  <a href="https://github.com/mvidalgarcia">github</a>
+  <a href="https://www.linkedin.com/in/mvidalgarcia">linkedin</a>
+  <a href="mailto:marcovidal67@gmail.com">email</a>
+</nav>
+<p class="colophon">The portrait began as a selfie by a lake. The typeface, in a 1780 Don Quixote.</p>

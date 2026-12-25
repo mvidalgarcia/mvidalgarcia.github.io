@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article>
+<h1>{{ page.title | escape }}</h1>
+<p class="date"><time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%-d %b %Y" }}{% if page.stage %} · {{ page.stage | escape }}{% endif %}</time></p>
+{{ content }}
+</article>
+<nav class="links"><a href="/thoughts/">all thoughts</a></nav>
