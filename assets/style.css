@@ -1,7 +1,7 @@
-@font-face{font-family:"Ibarra Real Nova";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/ibarra-real-nova-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Ibarra Real Nova";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/ibarra-real-nova-latin-400-italic.woff2) format("woff2")}
-@font-face{font-family:"Ibarra Real Nova";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/ibarra-real-nova-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:"Ibarra Real Nova";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/ibarra-real-nova-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Ibarra Real Nova";font-weight:400;font-style:normal;font-display:optional;src:url(fonts/ibarra-real-nova-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Ibarra Real Nova";font-weight:400;font-style:italic;font-display:optional;src:url(fonts/ibarra-real-nova-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Ibarra Real Nova";font-weight:500;font-style:normal;font-display:optional;src:url(fonts/ibarra-real-nova-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Ibarra Real Nova";font-weight:600;font-style:normal;font-display:optional;src:url(fonts/ibarra-real-nova-latin-600-normal.woff2) format("woff2")}
 
 /* --paper: fine grain plus faint mottling, generated in SVG. */
 :root {
@@ -9,14 +9,12 @@
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --bg: #f7f2e8; --ink: #514a40;
   --soft: #716857; --rule: #d9d1c0;
-  --portrait: url(/assets/portrait-light.webp);
   --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='4' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.25 0 0 0 0 0.25 0 0 0 0 0.25 0.270 0 0 0 -0.124'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23g)'/%3E%3Cfilter id='fi' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='4' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.25 0 0 0 0 0.25 0 0 0 0 0.25 0.070 0 0 0 -0.032'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23fi)'/%3E%3C/svg%3E");
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #1d1a16; --ink: #ddd4c4;
     --soft: #a89e8f; --rule: #3b352d;
-    --portrait: url(/assets/portrait-dark.webp);
     --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='4' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.135 0 0 0 -0.062'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23g)'/%3E%3Cfilter id='fi' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='4' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.035 0 0 0 -0.016'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23fi)'/%3E%3C/svg%3E");
   }
 }
@@ -44,7 +42,8 @@ time { color: var(--soft); font: 14px/1.6 var(--mono); white-space: nowrap; }
 .index li { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .index a { min-width: 0; font-size: 26px; line-height: 1.2; text-decoration: none; }
 
-/* Home: the portrait is a one-colour mask, so it is always drawn in the text colour. */
+/* Home: the portrait is a one-colour mask, so it is always drawn in the text colour.
+   --portrait comes from portrait-light.css or portrait-dark.css. */
 .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 34px; border-bottom: 1px solid var(--rule); }
 .top h1 { margin: 0; border: 0; }
 .portrait { flex: none; width: 214px; aspect-ratio: 780 / 730; background: var(--ink); -webkit-mask: var(--portrait) center bottom / contain no-repeat; mask: var(--portrait) center bottom / contain no-repeat; }
